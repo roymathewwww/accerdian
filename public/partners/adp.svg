@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="110" viewBox="0 0 260 110" fill="none">
+  <rect width="260" height="110" fill="transparent"/>
+  <g transform="translate(26 22)">
+    <text x="0" y="64" fill="#E03127" font-family="Arial, sans-serif" font-size="86" font-weight="700" letter-spacing="-2">ADP</text>
+    <path d="M6 54h130" stroke="#E03127" stroke-width="8"/>
+  </g>
+</svg>

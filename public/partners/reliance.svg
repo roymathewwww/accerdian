@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="110" viewBox="0 0 260 110" fill="none">
+  <rect width="260" height="110" fill="transparent"/>
+  <circle cx="44" cy="36" r="18" fill="#C8A65A"/>
+  <path d="M44 24c5 0 9 4 9 9 0 6-5 10-10 14-4-4-8-8-8-13 0-6 4-10 9-10z" fill="#F7E3B0"/>
+  <text x="24" y="72" fill="#1E1E1E" font-family="Georgia, serif" font-size="50" font-weight="500">Reliance</text>
+  <text x="24" y="98" fill="#353535" font-family="Arial, sans-serif" font-size="24" letter-spacing="0.2">Industries Limited</text>
+</svg>

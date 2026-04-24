@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="110" viewBox="0 0 260 110" fill="none">
+  <rect width="260" height="110" fill="transparent"/>
+  <defs>
+    <pattern id="stripes" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="4" fill="#1B75D0"/>
+      <rect y="4" width="8" height="4" fill="transparent"/>
+    </pattern>
+  </defs>
+  <text x="40" y="74" fill="url(#stripes)" font-family="Arial, sans-serif" font-size="74" font-weight="700" letter-spacing="4">IBM</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="110" viewBox="0 0 260 110" fill="none">
+  <rect width="260" height="110" fill="transparent"/>
+  <g transform="translate(28 30)">
+    <path d="M6 8l20-10-8 18" stroke="#F78F1E" stroke-width="4" fill="none"/>
+    <text x="22" y="46" fill="#0E4A8A" font-family="Arial, sans-serif" font-size="64" font-weight="700" font-style="italic" letter-spacing="2">CRIF</text>
+    <text x="20" y="66" fill="#0E4A8A" font-family="Arial, sans-serif" font-size="14" font-weight="700" font-style="italic">Together to the next level</text>
+  </g>
+</svg>
